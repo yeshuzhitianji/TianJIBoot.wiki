@@ -43,7 +43,8 @@
     sudo apt install python
 
 ### 创建python软链接
-
+    sudo rm -rf /usr/bin/python
+    sudo ln -s /usr/bin/python3 /usr/bin/python
 ### 安装NASM
     sudo apt install nasm
 
