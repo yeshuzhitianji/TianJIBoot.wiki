@@ -63,7 +63,7 @@
 ## 编译代码
 
 ### source
-    source 通用固件.sh
+    source edksetup.sh
 
 ### 编译
     build
