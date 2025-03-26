@@ -1,4 +1,6 @@
 # Release说明：
+
+下载source code即可
 ## 生成EFI
 wsl安装若遇到“error: externally-managed-environment”，请运行“pip config set global.break-system-packages true”
 然后运行，“pip install -r requirements.txt”
