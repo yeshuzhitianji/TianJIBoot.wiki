@@ -35,9 +35,6 @@
 ### update
     sudo apt update
 
-### upgrade
-    sudo apt upgrade
-
 ### 安装gcc，python
     sudo apt install gcc
     sudo apt install python3
