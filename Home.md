@@ -1,5 +1,5 @@
-# Release说明：
-
+# Release说明
+<img width="1080" alt="a" src="https://github.com/user-attachments/assets/0e830d53-3b53-4743-89fe-bb8f3dfa071e" />
 下载source code即可
 ## 生成EFI
 wsl安装若遇到“error: externally-managed-environment”，请运行“pip config set global.break-system-packages true”
