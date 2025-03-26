@@ -1,32 +1,3 @@
-# Release说明
-<img width="1080" alt="a" src="https://github.com/user-attachments/assets/0e830d53-3b53-4743-89fe-bb8f3dfa071e" />
-下载source code即可
-
-## 生成EFI
-
-### wsl安装若遇到“error: externally-managed-environment”，请运行
-    pip config set global.break-system-packages true
-
-### 然后运行
-    pip install -r requirements.txt
-
-### 再运行
-    python 生成EFI.py
-
-### 输入屏幕像素宽度和屏幕像素高度即可
-
-## 调整OpenCore所在的EFI分区大小至1GB
-自行搜索如何使用Disk genius调整分区大小
-
-## 复制生成的EFI文件至OpenCore（MacOS）所在的EFI分区
-若没有OpenCore，选择默认EFI分区即可
-<img width="910" alt="1" src="https://github.com/user-attachments/assets/c4507491-f443-476d-80d3-0157219e7d8c" />
-
-## 设置UEFI启动项并将其上移至最顶部
-在Disk genius工具栏的“工具”目录下
-<img width="910" alt="2" src="https://github.com/user-attachments/assets/12117150-ed9b-45eb-b0b0-3fb6d2bf6afe" />
-<img width="910" alt="3" src="https://github.com/user-attachments/assets/68aa272b-3e6d-4b47-9b3c-bfd8fba0cbe6" />
-
 # 编译说明
 
 ## 自行搜索教程安装WSL
@@ -67,6 +38,9 @@
 
 ## 生成EFI
 
+### 安装pip
+    sudo apt install python3-pip
+
 ### wsl安装若遇到“error: externally-managed-environment”，请运行
     pip config set global.break-system-packages true
 
@@ -77,3 +51,35 @@
     python 生成EFI.py
 
 ### 输入屏幕像素宽度和屏幕像素高度即可
+
+# Release说明
+<img width="1080" alt="a" src="https://github.com/user-attachments/assets/0e830d53-3b53-4743-89fe-bb8f3dfa071e" />
+下载source code即可
+
+## 生成EFI
+
+### 安装pip
+    sudo apt install python3-pip
+
+### wsl安装若遇到“error: externally-managed-environment”，请运行
+    pip config set global.break-system-packages true
+
+### 然后运行
+    pip install -r requirements.txt
+
+### 再运行
+    python 生成EFI.py
+
+### 输入屏幕像素宽度和屏幕像素高度即可
+
+## 调整OpenCore所在的EFI分区大小至1GB
+自行搜索如何使用Disk genius调整分区大小
+
+## 复制生成的EFI文件至OpenCore（MacOS）所在的EFI分区
+若没有OpenCore，选择默认EFI分区即可
+<img width="910" alt="1" src="https://github.com/user-attachments/assets/c4507491-f443-476d-80d3-0157219e7d8c" />
+
+## 设置UEFI启动项并将其上移至最顶部
+在Disk genius工具栏的“工具”目录下
+<img width="910" alt="2" src="https://github.com/user-attachments/assets/12117150-ed9b-45eb-b0b0-3fb6d2bf6afe" />
+<img width="910" alt="3" src="https://github.com/user-attachments/assets/68aa272b-3e6d-4b47-9b3c-bfd8fba0cbe6" />
