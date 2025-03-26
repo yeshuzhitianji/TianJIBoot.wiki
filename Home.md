@@ -108,7 +108,7 @@
      
     disable-pip-version-check = true
 
-### cd 返回工作目录"天玑启动器"
+### cd 返回工作目录
 
 ### 然后运行
     pip install -r requirements.txt
