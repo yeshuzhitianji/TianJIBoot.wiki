@@ -57,9 +57,8 @@
 ### 构建必备软件包的信息列表
     sudo apt install build-essential
 
-### 安装make与git
+### 安装make
     sudo apt install make
-    sudo apt install git
 
 ## 编译代码
 
