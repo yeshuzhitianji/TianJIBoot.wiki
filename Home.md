@@ -32,6 +32,12 @@
 ## 自行搜索教程安装WSL1（WSL1编译较快）
 
 ## 配置环境
+### update
+    sudo apt update
+
+### upgrade
+    sudo apt upgrade
+
 ### 安装gcc，python
     sudo apt install gcc
     sudo apt install python
