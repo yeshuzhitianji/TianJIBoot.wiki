@@ -45,11 +45,11 @@
     pip config set global.break-system-packages true
 
 ### pip 换源
-cd ~                    
-mkdir .pip             # 新建.pip隐藏文件夹
-cd .pip                # 进入.pip文件夹   
-touch pip.conf         # 新建pip.conf文件
-vim pip.conf           # 用vim编辑pip.conf文件
+    cd ~                    
+    mkdir .pip             # 新建.pip隐藏文件夹
+    cd .pip                # 进入.pip文件夹   
+    touch pip.conf         # 新建pip.conf文件
+    vim pip.conf           # 用vim编辑pip.conf文件
 
 ### pip.conf文件内容为：
 
