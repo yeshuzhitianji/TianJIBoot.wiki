@@ -3,13 +3,17 @@
 下载source code即可
 
 ## 生成EFI
-wsl安装若遇到“error: externally-managed-environment”，请运行
+
+### wsl安装若遇到“error: externally-managed-environment”，请运行
     pip config set global.break-system-packages true
-然后运行，
+
+### 然后运行
     pip install -r requirements.txt
-再运行
+
+### 再运行
     python 生成EFI.py
-输入屏幕像素宽度和屏幕像素高度即可
+
+### 输入屏幕像素宽度和屏幕像素高度即可
 
 ## 调整OpenCore所在的EFI分区大小至1GB
 自行搜索如何使用Disk genius调整分区大小
@@ -51,13 +55,22 @@ wsl安装若遇到“error: externally-managed-environment”，请运行
     sudo apt install git
 
 ## 编译代码
+
+### source
     source edksetup.sh
 
+### 编译
+    build
+
 ## 生成EFI
-wsl安装若遇到“error: externally-managed-environment”，请运行
+
+### wsl安装若遇到“error: externally-managed-environment”，请运行
     pip config set global.break-system-packages true
-然后运行，
+
+### 然后运行
     pip install -r requirements.txt
-再运行
+
+### 再运行
     python 生成EFI.py
-输入屏幕像素宽度和屏幕像素高度即可
+
+### 输入屏幕像素宽度和屏幕像素高度即可
