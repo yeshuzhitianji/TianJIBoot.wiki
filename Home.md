@@ -44,6 +44,27 @@
 ### wsl安装若遇到“error: externally-managed-environment”，请运行
     pip config set global.break-system-packages true
 
+### pip 换源
+cd ~                    
+mkdir .pip             # 新建.pip隐藏文件夹
+cd .pip                # 进入.pip文件夹   
+touch pip.conf         # 新建pip.conf文件
+vim pip.conf           # 用vim编辑pip.conf文件
+
+### pip.conf文件内容为：
+
+[global]
+ 
+index-url=https://pypi.tuna.tsinghua.edu.cn/simple
+ 
+timeout = 6000
+ 
+[install]
+ 
+trusted-host=pypi.tuna.tsinghua.edu.cn
+ 
+disable-pip-version-check = true
+
 ### 然后运行
     pip install -r requirements.txt
 
