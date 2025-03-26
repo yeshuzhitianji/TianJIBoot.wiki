@@ -18,3 +18,37 @@ wsl安装若遇到“error: externally-managed-environment”，请运行“pip 
 在Disk genius工具栏的“工具”目录下
 <img width="910" alt="2" src="https://github.com/user-attachments/assets/12117150-ed9b-45eb-b0b0-3fb6d2bf6afe" />
 <img width="910" alt="3" src="https://github.com/user-attachments/assets/68aa272b-3e6d-4b47-9b3c-bfd8fba0cbe6" />
+
+# 编译说明
+
+## 自行搜索教程安装WSL1（WSL1编译较快）
+
+## 配置环境
+### 安装gcc，python
+    sudo apt install gcc
+    sudo apt install python
+
+### 创建python软链接
+
+### 安装NASM
+    sudo apt install nasm
+
+### 安装asl
+    sudo apt install iasl
+
+### 安装uuid库
+    sudo apt install uuid-dev
+
+### 构建必备软件包的信息列表
+    sudo apt install build-essential
+
+### 安装make与git
+    sudo apt install make
+    sudo apt install git
+
+## 编译代码
+    source edksetup.sh
+## 生成EFI
+wsl安装若遇到“error: externally-managed-environment”，请运行“pip config set global.break-system-packages true”
+然后运行，“pip install -r requirements.txt”
+再运行“python 生成EFI.py”，输入屏幕像素宽度和屏幕像素高度即可
