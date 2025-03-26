@@ -40,7 +40,7 @@
 
 ### 安装gcc，python
     sudo apt install gcc
-    sudo apt install python
+    sudo apt install python3
 
 ### 创建python软链接
     sudo rm -rf /usr/bin/python
