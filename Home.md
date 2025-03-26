@@ -65,6 +65,8 @@
      
     disable-pip-version-check = true
 
+### cd 返回工作目录"TianJIBoot"
+
 ### 然后运行
     pip install -r requirements.txt
 
@@ -105,6 +107,8 @@
     trusted-host=pypi.tuna.tsinghua.edu.cn
      
     disable-pip-version-check = true
+
+### cd 返回工作目录"天玑启动器"
 
 ### 然后运行
     pip install -r requirements.txt
