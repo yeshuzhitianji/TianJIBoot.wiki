@@ -1,3 +1,10 @@
+# 应用截图
+<img width="1080" alt="d" src="https://github.com/user-attachments/assets/14200e57-a6ec-4fb5-bf48-0661cac9a609" />
+<img width="1080" alt="A" src="https://github.com/user-attachments/assets/3fbff431-6b35-4dd1-afe1-26741f7d85be" />
+<img width="1080" alt="B" src="https://github.com/user-attachments/assets/03acea3a-fb35-40ad-ae20-f79eb2e28c73" />
+<img width="1080" alt="C" src="https://github.com/user-attachments/assets/9eb7bf39-05c8-423c-8bb4-70997a236fa7" />
+
+
 # 编译说明
 
 ## 自行搜索教程安装WSL
