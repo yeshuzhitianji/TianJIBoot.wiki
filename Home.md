@@ -31,7 +31,7 @@
 ## 编译代码
 
 ### source
-    source edksetup.sh
+    source 通用固件.sh
 
 ### 编译
     build
