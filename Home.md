@@ -134,5 +134,6 @@
 
 ## 设置UEFI启动项并将其上移至最顶部
 在Disk genius工具栏的“工具”目录下
-<img width="910" alt="2" src="https://github.com/user-attachments/assets/12117150-ed9b-45eb-b0b0-3fb6d2bf6afe" />
-<img width="910" alt="3" src="https://github.com/user-attachments/assets/68aa272b-3e6d-4b47-9b3c-bfd8fba0cbe6" />
+<img width="912" alt="设置UEFI启动项" src="https://github.com/user-attachments/assets/d3ec0929-be60-43bd-a4fd-06d64f1ced65" />
+<img width="518" alt="选择所有文件" src="https://github.com/user-attachments/assets/bf3f9c58-f7ca-44c2-bbca-30f9e4d9c334" />
+<img width="581" alt="设置UEFI选项" src="https://github.com/user-attachments/assets/5ea4ca34-941f-45e9-88a4-4a3872e29bd7" />
